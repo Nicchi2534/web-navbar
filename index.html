@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navbar</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+
+<header class="bg-gray-400">
+  <div class="flex items-center justify-between px-1 py-4">
+
+    <!-- LEFT SIDE -->
+    <div class="flex items-center">
+
+      <!-- Logo -->
+      <a href="#" class="flex items-center mr-3">
+        <img src="./letter-n (1).png" alt="logo" class="w-8 h-8">
+      </a>
+
+      <!-- Links -->
+      <ul class="hidden lg:flex items-center space-x-3">
+        <li><a href="#" class="px-2 border-b-2">Link1</a></li>
+        <li><a href="#" class="px-2 border-b-2">Link2</a></li>
+        <li><a href="#" class="px-2 border-b-2">Link3</a></li>
+        <li><a href="#" class="px-2 border-b-2">Link4</a></li>
+      </ul>
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="hidden lg:flex items-center space-x-3 mr-1">
+      <button class="px-4 py-2">Sign in</button>
+      <button class="px-4 py-2 bg-violet-600 text-white rounded">
+        Sign up
+      </button>
+    </div>
+
+    <!-- MOBILE -->
+    <button class="lg:hidden mr-1">
+      <img src="./hamburger.png" class="w-6 h-6">
+    </button>
+
+  </div>
+</header>
+
+</body>
+</html>
